@@ -46,16 +46,7 @@ This project is built with [Next.js](https://nextjs.org/).
    Open [http://localhost:6006](http://localhost:6006) to view your component library in isolation.
 
 ## Development & Testing
-
-### 📚 Storybook
-This project uses **Storybook** for UI development and testing. It allows you to build the `CommandPalette` component in isolation without needing to navigate the full app.
-
-- **Stories Location**: `src/components/CommandPalette/` (Co-located with components)
-- **Run Storybook**: `npm run storybook`
-- **Build Static Storybook**: `npm run build-storybook`
-
-Check out `src/components/CommandPalette/CommandPalette.stories.tsx` to see how the palette is mocked with different command sets.
-
+live link- https://fuzzy-search-with-react-l5pu.vercel.app/
 ## Usage
 ### 1. Wrap your application
 Wrap your root layout or application component with `CommandProvider`:
